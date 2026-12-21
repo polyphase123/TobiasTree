@@ -1,0 +1,1331 @@
+0 HEAD
+1 SOUR TobiasFamilyTree
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @S1@
+0 @S1@ SUBM
+1 NAME Tobias family
+0 @I1@ INDI
+1 NAME Mariano /Pizarro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1700
+1 DEAT Y
+1 REFN PZQZ-NFP
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Catharina /Pizarro/
+1 SEX F
+1 BIRT
+2 DATE 1730
+1 DEAT Y
+1 REFN P84N-SX2
+1 FAMC @F1@
+0 @I3@ INDI
+1 NAME Mariano /Pizarro/
+1 SEX M
+1 BIRT
+2 DATE 1740
+1 DEAT Y
+1 REFN PNZ4-TXH
+1 FAMC @F1@
+0 @I4@ INDI
+1 NAME Julio /Pizarro/
+1 SEX M
+1 BIRT
+2 DATE 1740
+1 DEAT Y
+1 REFN PZ7H-VVZ
+1 FAMC @F1@
+0 @I5@ INDI
+1 NAME Vicente /Pizarro/
+1 SEX M
+1 BIRT
+2 DATE 1740
+1 DEAT Y
+1 REFN PHZT-4FQ
+1 FAMC @F1@
+0 @I6@ INDI
+1 NAME Estephania /Pizarro/
+1 SEX F
+1 DEAT
+2 DATE 1788
+1 REFN PZQZ-VSV
+1 FAMC @F1@
+0 @I7@ INDI
+1 NAME Clemencia /Pizarro/
+1 SEX F
+1 DEAT
+2 DATE 1813
+1 REFN PNMX-M8Q
+1 FAMC @F1@
+0 @I8@ INDI
+1 NAME Pedro /Pizarro/
+1 SEX M
+1 DEAT
+2 DATE 1845
+1 REFN PNMX-7RP
+1 FAMC @F1@
+0 @I9@ INDI
+1 NAME Gregoria /Pizarro/
+1 SEX F
+1 DEAT Y
+1 REFN PNML-9BL
+1 FAMC @F1@
+0 @I10@ INDI
+1 NAME Justo /Pizarro/
+1 SEX M
+1 DEAT Y
+1 REFN P8QR-PNV
+1 FAMC @F1@
+0 @I11@ INDI
+1 NAME Quintin /Pizarro/
+1 SEX M
+1 DEAT Y
+1 REFN PFYF-HB3
+1 FAMC @F1@
+0 @I12@ INDI
+1 NAME Sebastian /Pizarro/
+1 SEX M
+1 BIRT
+2 DATE BET 1740 AND 1749
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE ABT 1820
+1 REFN P93F-49F
+1 FAMC @F1@
+1 FAMS @F2@
+0 @I13@ INDI
+1 NAME Maria /Bernavela/
+1 SEX F
+1 DEAT Y
+1 REFN P93F-M89
+1 FAMS @F2@
+0 @I14@ INDI
+1 NAME Canuto /Pizarro/
+1 SEX M
+1 BIRT
+2 DATE 1770
+1 DEAT Y
+1 REFN PZ7H-KVQ
+1 FAMC @F2@
+0 @I15@ INDI
+1 NAME Pioquinta /Pizarro/
+1 SEX F
+1 BIRT
+2 DATE 1789
+1 DEAT Y
+1 REFN P93F-SST
+1 FAMC @F2@
+0 @I16@ INDI
+1 NAME Fruto /Pizarro/
+1 SEX M
+1 DEAT Y
+1 REFN P93F-NXG
+1 FAMC @F2@
+0 @I17@ INDI
+1 NAME Emiterio /Pizarro/
+1 SEX M
+1 DEAT Y
+1 REFN P8Q3-53P
+1 FAMC @F2@
+0 @I18@ INDI
+1 NAME Francisco /Pizarro/
+1 SEX M
+1 DEAT Y
+1 FAMC @F2@
+0 @I19@ INDI
+1 NAME Pedro /Thovias/
+1 SEX M
+1 DEAT Y
+1 REFN PNQ5-HQW
+1 FAMS @F3@
+0 @I20@ INDI
+1 NAME Victoria /Salvio/
+1 SEX F
+1 DEAT Y
+1 REFN PNQ5-HQF
+1 FAMS @F3@
+0 @I21@ INDI
+1 NAME Desiderio /Thovias/
+1 SEX M
+1 BIRT
+2 DATE BET 1780 AND 1789
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT Y
+1 OCCU Probable gobernadorcillo of Santo Domingo, about 1817
+1 REFN P93X-6R6
+1 FAMC @F3@
+1 FAMS @F4@
+1 FAMS @F5@
+0 @I22@ INDI
+1 NAME Michaela /Thovias/
+1 SEX F
+1 BIRT
+2 DATE 1807
+1 DEAT
+2 DATE 1808
+1 REFN P93X-2N7
+1 FAMC @F4@
+0 @I23@ INDI
+1 NAME Lorenza /Bumatay/
+1 SEX F
+1 BIRT
+2 DATE 1788
+1 DEAT
+2 DATE 1808
+1 REFN PNQG-KPR
+1 FAMS @F4@
+0 @I24@ INDI
+1 NAME Leona Ysabela /Pizarro/
+1 SEX F
+1 BIRT
+2 DATE 29 AUG 1787
+2 PLAC Vigan, Ilocos Sur, Philippines
+1 DEAT Y
+1 REFN P93X-QBN
+1 FAMC @F2@
+1 FAMS @F5@
+0 @I25@ INDI
+1 NAME Apolonio /Thovias/
+1 SEX M
+1 BIRT
+2 DATE 8 FEB 1810
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT Y
+1 OCCU Probable gobernadorcillo of Santo Domingo, about 1853
+1 REFN P93X-J71
+1 FAMC @F5@
+1 FAMS @F6@
+0 @I26@ INDI
+1 NAME Maria //
+1 SEX F
+1 DEAT Y
+1 FAMS @F6@
+0 @I27@ INDI
+1 NAME Mauricio /Tobias/
+1 SEX M
+1 DEAT Y
+1 FAMC @F6@
+0 @I28@ INDI
+1 NAME Jacinta /Thovias/
+1 SEX F
+1 BIRT
+2 DATE 1812
+1 DEAT Y
+1 REFN P93X-C1D
+1 FAMC @F5@
+0 @I29@ INDI
+1 NAME Isaac /Thovias/
+1 SEX M
+1 BIRT
+2 DATE 1814
+1 DEAT Y
+1 REFN P93F-BYS
+1 FAMC @F5@
+0 @I30@ INDI
+1 NAME Leonardo /Thovias/
+1 SEX M
+1 BIRT
+2 DATE 1817
+1 DEAT Y
+1 REFN P93F-XDF
+1 FAMC @F5@
+0 @I31@ INDI
+1 NAME Tiburcio /Thovias/
+1 SEX M
+1 BIRT
+2 DATE 1819
+1 DEAT Y
+1 FAMC @F5@
+0 @I32@ INDI
+1 NAME Pedro /Thovias/
+1 SEX M
+1 DEAT Y
+1 FAMC @F5@
+0 @I33@ INDI
+1 NAME Januario /Thovias/
+1 SEX M
+1 BIRT
+2 DATE 1823
+1 DEAT Y
+1 FAMC @F5@
+0 @I34@ INDI
+1 NAME Tiburcio /Tobias/
+1 SEX M
+1 BIRT
+2 DATE ABT 1820
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE 1 DEC 1863
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN KH13-ZH8
+1 FAMC @F5@
+1 FAMS @F7@
+0 @I35@ INDI
+1 NAME Isabel /Tacderas/
+1 SEX F
+1 BIRT
+2 DATE ABT 1825
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE BEF JUN 1890
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN KCGT-C14
+1 FAMS @F7@
+0 @I36@ INDI
+1 NAME Felipe Tacderas /Tobias/
+1 SEX M
+1 BIRT
+2 DATE ABT 1836
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE 27 NOV 1917
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN K8X2-7TR
+1 FAMC @F7@
+1 FAMS @F8@
+0 @I37@ INDI
+1 NAME Ignacia Ballesteros /Bañes/
+1 SEX F
+1 BIRT
+2 DATE 1845
+1 DEAT
+2 DATE 1917
+1 FAMS @F8@
+0 @I38@ INDI
+1 NAME Pablo Tacderas /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1849
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE 31 AUG 1925
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN KHHF-X11
+1 FAMC @F7@
+1 FAMS @F9@
+0 @I39@ INDI
+1 NAME Anacleta Tacardon /Torreno/
+1 SEX F
+1 BIRT
+2 DATE 1845
+1 DEAT Y
+1 FAMS @F9@
+0 @I40@ INDI
+1 NAME Ines Tacderas /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1849
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE 22 NOV 1931
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN K842-YY2
+1 FAMC @F7@
+1 FAMS @F10@
+0 @I41@ INDI
+1 NAME Juan Villanueva /Torrijos/
+1 SEX M
+1 BIRT
+2 DATE 1847
+1 DEAT Y
+1 FAMS @F10@
+0 @I42@ INDI
+1 NAME Januario Tacderas /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 19 SEP 1861
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE 14 DEC 1948
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 OCCU Capitán (town head), from a source on FamilySearch; very likely also presidente municipal of Santo Domingo, 1911–1915, and justice of the peace
+1 REFN K8WP-8H9
+1 FAMC @F7@
+1 FAMS @F12@
+0 @I43@ INDI
+1 NAME Lucia /Pizarro/
+1 SEX F
+1 DEAT Y
+1 FAMS @F11@
+0 @I44@ INDI
+1 NAME Cornelia /Pizarro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1865
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE BEF 1906
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN LQRV-12W
+1 FAMC @F11@
+1 FAMS @F12@
+0 @I45@ INDI
+1 NAME Susana Pizarro /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1882
+1 DEAT
+2 DATE 1883
+1 REFN M8GM-F5N
+1 FAMC @F12@
+0 @I46@ INDI
+1 NAME José Pizarro /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 3 MAY 1884
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE BEF 17 AUG 1957
+1 OCCU Wrote and signed documents for others in Santo Domingo, 1915–1916; very likely its municipal secretary
+1 REFN KZKD-K5J
+1 FAMC @F12@
+1 FAMS @F21@
+0 @I47@ INDI
+1 NAME Obdulia Pizarro /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 3 SEP 1886
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE 18 FEB 1975
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN K8QV-72H
+1 FAMC @F12@
+0 @I48@ INDI
+1 NAME Paula Pizarro /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 29 JUN 1891
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE 1 APR 1980
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN KZQN-1F9
+1 FAMC @F12@
+1 FAMS @F13@
+1 FAMS @F14@
+0 @I49@ INDI
+1 NAME José /Alcantara/
+1 SEX M
+1 DEAT Y
+1 FAMS @F13@
+0 @I50@ INDI
+1 NAME Severino Briones /Battad/
+1 SEX M
+1 BIRT
+2 DATE 1890
+1 DEAT
+2 DATE 1970
+1 FAMS @F14@
+0 @I51@ INDI
+1 NAME Sixto Pizarro /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1893
+1 DEAT
+2 DATE 1904
+1 REFN LXQC-F8C
+1 FAMC @F12@
+0 @I52@ INDI
+1 NAME Buenaventura Pizarro /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 14 JUL 1895
+2 PLAC Vigan, Ilocos Sur, Philippines
+1 DEAT
+2 DATE BEF 1990
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN K4YF-X36
+1 FAMC @F12@
+0 @I53@ INDI
+1 NAME Benigna Pizarro /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 27 JUN 1897
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE 1983
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN KC3K-DCV
+1 FAMC @F12@
+0 @I54@ INDI
+1 NAME Antonio Pizarro /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1898
+1 DEAT
+2 DATE 1905
+1 REFN KZYN-46N
+1 FAMC @F12@
+0 @I55@ INDI
+1 NAME Priscilo Antonio Pizarro /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 15 JAN 1900
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 DEAT
+2 DATE 7 NOV 1948
+2 PLAC Santo Domingo, Ilocos Sur, Philippines
+1 REFN M8GM-NWG
+1 FAMC @F12@
+1 FAMS @F15@
+0 @I56@ INDI
+1 NAME Emiliana Battad /Tadena/
+1 SEX F
+1 BIRT
+2 DATE 1903
+1 DEAT
+2 DATE 1988
+1 FAMS @F15@
+0 @I57@ INDI
+1 NAME Modesto Pizarro /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1903
+1 DEAT
+2 DATE 1904
+1 FAMC @F12@
+0 @I58@ INDI
+1 NAME Santiago /Siazon/
+1 SEX M
+1 BIRT
+2 DATE ABT 1868
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT
+2 PLAC Alcala, Cagayan, Philippines
+1 REFN G7YZ-YCS
+1 FAMS @F16@
+0 @I59@ INDI
+1 NAME Tomasa /Zorilla/
+1 SEX F
+1 BIRT
+2 DATE ABT 1870
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT Y
+1 REFN G7YZ-RHH
+1 FAMS @F16@
+0 @I60@ INDI
+1 NAME Teodora /Siazon/
+1 SEX F
+1 DEAT Y
+1 REFN G7Y8-8GJ
+1 FAMC @F16@
+1 FAMS @F21@
+0 @I61@ INDI
+1 NAME Aguida Zorilla /Siazon/
+1 SEX F
+1 BIRT
+2 DATE ABT 1885
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT
+2 DATE ABT 1972
+2 PLAC Baggao, Cagayan, Philippines
+1 REFN G7Y8-M4W
+1 FAMC @F16@
+1 FAMS @F17@
+0 @I62@ INDI
+1 NAME Geronimo /Carmona/
+1 SEX M
+1 DEAT Y
+1 FAMS @F17@
+0 @I63@ INDI
+1 NAME Romalda Zorilla /Siazon/
+1 SEX F
+1 BIRT
+2 DATE ABT 1888
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT
+2 PLAC Alcala, Cagayan, Philippines
+1 REFN G7YZ-LJJ
+1 FAMC @F16@
+1 FAMS @F18@
+0 @I64@ INDI
+1 NAME Valentin /Catral/
+1 SEX M
+1 BIRT
+2 DATE 1885
+1 DEAT Y
+1 FAMS @F18@
+0 @I65@ INDI
+1 NAME Primitivo Zorilla /Siazon/
+1 SEX M
+1 BIRT
+2 DATE ABT 1890
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT
+2 PLAC Alcala, Cagayan, Philippines
+1 REFN G7YZ-RXJ
+1 FAMC @F16@
+1 FAMS @F19@
+0 @I66@ INDI
+1 NAME Petra /Alvarado/
+1 SEX F
+1 BIRT
+2 DATE 1892
+1 DEAT Y
+1 FAMS @F19@
+0 @I67@ INDI
+1 NAME Florencio Zorilla /Siazon/
+1 SEX M
+1 BIRT
+2 DATE 1890
+1 DEAT Y
+1 FAMC @F16@
+0 @I68@ INDI
+1 NAME Josefa Zorilla /Siazon/
+1 SEX F
+1 BIRT
+2 DATE ABT 1900
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT
+2 DATE BEF 2000
+2 PLAC Alcala, Cagayan, Philippines
+1 REFN L6RC-BXR
+1 FAMC @F16@
+1 FAMS @F20@
+0 @I69@ INDI
+1 NAME Euloguio Reyes /Carrillo/
+1 SEX M
+1 DEAT Y
+1 FAMS @F20@
+0 @I70@ INDI
+1 NAME Alejo Zorilla /Siazon/
+1 SEX M
+1 DEAT Y
+1 FAMC @F16@
+0 @I71@ INDI
+1 NAME Amado Zorilla /Siazon/
+1 SEX M
+1 BIRT
+2 PLAC Cagayan, Philippines
+1 DEAT Y
+1 REFN G7Y8-Q44
+1 FAMC @F16@
+0 @I72@ INDI
+1 NAME Juan Zorilla /Siazon/
+1 SEX M
+1 DEAT Y
+1 FAMC @F16@
+0 @I73@ INDI
+1 NAME Pancracio Zorilla /Siazon/
+1 SEX M
+1 DEAT Y
+1 FAMC @F16@
+0 @I74@ INDI
+1 NAME Asuncion Siazon /Tobias/
+1 SEX F
+1 BIRT
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT
+2 PLAC Alcala, Cagayan, Philippines
+1 REFN G7YL-ZJF
+1 FAMC @F21@
+0 @I75@ INDI
+1 NAME Efren Siazon /Tobias/
+1 SEX M
+1 BIRT
+2 DATE ABT 1928
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT
+2 PLAC Cagayan, Philippines
+1 REFN G7YL-CX6
+1 FAMC @F21@
+0 @I76@ INDI
+1 NAME Estrella Siazon /Tobias/
+1 SEX F
+1 BIRT
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT Y
+1 REFN G7YL-36P
+1 FAMC @F21@
+0 @I77@ INDI
+1 NAME Percival Siazon /Tobias/
+1 SEX M
+1 BIRT
+2 DATE ABT 1923
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT Y
+1 REFN G7YL-7VR
+1 FAMC @F21@
+0 @I78@ INDI
+1 NAME Purita Siazon /Tobias/
+1 SEX F
+1 BIRT
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT Y
+1 REFN G7Y2-L93
+1 FAMC @F21@
+0 @I79@ INDI
+1 NAME Rodolfo Siazon /Tobias/
+1 SEX M
+1 BIRT
+2 DATE ABT 1933
+2 PLAC Alcala, Cagayan, Philippines
+1 DEAT
+2 PLAC Alcala, Cagayan, Philippines
+1 REFN G7YL-8QY
+1 FAMC @F21@
+1 FAMS @F23@
+0 @I80@ INDI
+1 NAME Victoriano /Bucala/
+1 SEX M
+1 DEAT Y
+1 FAMS @F22@
+0 @I81@ INDI
+1 NAME Lourdes /Daniel/
+1 SEX F
+1 DEAT Y
+1 FAMS @F22@
+0 @I82@ INDI
+1 NAME Leticia /Bucala/
+1 SEX F
+1 BIRT
+2 DATE ABT 1936
+1 DEAT Y
+1 FAMC @F22@
+1 FAMS @F23@
+0 @I83@ INDI
+1 NAME Gregorio Bañes /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1864
+1 DEAT Y
+1 FAMC @F8@
+0 @I84@ INDI
+1 NAME Cayetana Bañes /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1867
+1 DEAT Y
+1 FAMC @F8@
+0 @I85@ INDI
+1 NAME Matea Bañes /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1870
+1 DEAT Y
+1 FAMC @F8@
+0 @I86@ INDI
+1 NAME Maria Bañes /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1873
+1 DEAT Y
+1 FAMC @F8@
+0 @I87@ INDI
+1 NAME Irene Bañes /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1876
+1 DEAT Y
+1 FAMC @F8@
+0 @I88@ INDI
+1 NAME Gaudencia Bañes /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1879
+1 DEAT Y
+1 FAMC @F8@
+0 @I89@ INDI
+1 NAME Juan Bañes /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1881
+1 DEAT
+2 DATE 1883
+1 FAMC @F8@
+0 @I90@ INDI
+1 NAME Melecio Bañes /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1884
+1 DEAT
+2 DATE 1945
+1 FAMC @F8@
+0 @I91@ INDI
+1 NAME Isabelo Bañes /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1889
+1 DEAT Y
+1 FAMC @F8@
+0 @I92@ INDI
+1 NAME Emerenciana Torreno /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1866
+1 DEAT
+2 DATE 1872
+1 FAMC @F9@
+0 @I93@ INDI
+1 NAME Geronima Torreno /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1867
+1 DEAT Y
+1 FAMC @F9@
+0 @I94@ INDI
+1 NAME Faustino Torreno /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1870
+1 DEAT
+2 DATE 1929
+1 FAMC @F9@
+0 @I95@ INDI
+1 NAME Silverio Torreno /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1872
+1 DEAT Y
+1 FAMC @F9@
+0 @I96@ INDI
+1 NAME Pedro Torreno /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1874
+1 DEAT
+2 DATE 1876
+1 FAMC @F9@
+0 @I97@ INDI
+1 NAME Josefa Torreno /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1876
+1 DEAT
+2 DATE 1958
+1 FAMC @F9@
+0 @I98@ INDI
+1 NAME Antonio Torreno /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1879
+1 DEAT Y
+1 FAMC @F9@
+0 @I99@ INDI
+1 NAME Consorcia Torreno /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1882
+1 DEAT
+2 DATE 1883
+1 FAMC @F9@
+0 @I100@ INDI
+1 NAME Melecia Torreno /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1884
+1 DEAT
+2 DATE 1910
+1 FAMC @F9@
+0 @I101@ INDI
+1 NAME Juana Tobias /Torrijos/
+1 SEX F
+1 BIRT
+2 DATE 1866
+1 DEAT
+2 DATE 1870
+1 FAMC @F10@
+0 @I102@ INDI
+1 NAME Rocendo Tobias /Torrijos/
+1 SEX M
+1 BIRT
+2 DATE 1868
+1 DEAT Y
+1 FAMC @F10@
+0 @I103@ INDI
+1 NAME Segunda Tobias /Torrijos/
+1 SEX F
+1 BIRT
+2 DATE 1870
+1 DEAT Y
+1 FAMC @F10@
+0 @I104@ INDI
+1 NAME Roman Tobias /Torrijos/
+1 SEX M
+1 BIRT
+2 DATE 1872
+1 DEAT Y
+1 FAMC @F10@
+0 @I105@ INDI
+1 NAME Leodegario Tobias /Torrijos/
+1 SEX M
+1 BIRT
+2 DATE 1874
+1 DEAT Y
+1 FAMC @F10@
+0 @I106@ INDI
+1 NAME Sergia Tobias /Torrijos/
+1 SEX F
+1 BIRT
+2 DATE 1876
+1 DEAT Y
+1 FAMC @F10@
+0 @I107@ INDI
+1 NAME Emiliana Tobias /Torrijos/
+1 SEX F
+1 BIRT
+2 DATE 1878
+1 DEAT
+2 DATE 1921
+1 FAMC @F10@
+0 @I108@ INDI
+1 NAME Damasa Tobias /Torrijos/
+1 SEX F
+1 BIRT
+2 DATE 1883
+1 DEAT Y
+1 FAMC @F10@
+0 @I109@ INDI
+1 NAME Andrea Tobias /Torrijos/
+1 SEX F
+1 BIRT
+2 DATE 1885
+1 DEAT
+2 DATE 1885
+1 FAMC @F10@
+0 @I110@ INDI
+1 NAME Flaviano Tobias /Torrijos/
+1 SEX M
+1 BIRT
+2 DATE 1886
+1 DEAT Y
+1 FAMC @F10@
+0 @I111@ INDI
+1 NAME Maximino Tobias /Torrijos/
+1 SEX M
+1 BIRT
+2 DATE 1889
+1 DEAT Y
+1 FAMC @F10@
+0 @I112@ INDI
+1 NAME Jidencio Tobias /Battad/
+1 SEX M
+1 BIRT
+2 DATE 1928
+1 DEAT Y
+1 FAMC @F14@
+0 @I113@ INDI
+1 NAME Jaime Tobias /Battad/
+1 SEX M
+1 BIRT
+2 DATE 1929
+1 DEAT
+2 DATE 1929
+1 FAMC @F14@
+0 @I114@ INDI
+1 NAME Pacifico Tobias /Battad/
+1 SEX M
+1 BIRT
+2 DATE 1930
+1 DEAT Y
+1 FAMC @F14@
+0 @I115@ INDI
+1 NAME Onofre Tobias /Battad/
+1 SEX M
+1 BIRT
+2 DATE 1932
+1 DEAT Y
+1 FAMC @F14@
+0 @I116@ INDI
+1 NAME Conrado Tobias /Battad/
+1 SEX M
+1 BIRT
+2 DATE 1934
+1 DEAT
+2 DATE 1935
+1 FAMC @F14@
+0 @I117@ INDI
+1 NAME Modesto /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1926
+1 DEAT
+2 DATE 1969
+1 FAMC @F15@
+0 @I118@ INDI
+1 NAME Diosdado Tadena /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1933
+1 DEAT
+2 DATE 2007
+1 FAMC @F15@
+0 @I119@ INDI
+1 NAME Alfredo Tadena /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1935
+1 DEAT
+2 DATE 1942
+1 FAMC @F15@
+0 @I120@ INDI
+1 NAME Eligio Tadena /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1938
+1 DEAT
+2 DATE 1938
+1 FAMC @F15@
+0 @I121@ INDI
+1 NAME Loreto Tadena /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1940
+1 DEAT
+2 DATE 1999
+1 FAMC @F15@
+0 @I122@ INDI
+1 NAME Maria Cristina Tadena /Tobias/
+1 SEX F
+1 BIRT
+2 DATE 1942
+1 DEAT
+2 DATE 1943
+1 FAMC @F15@
+0 @I123@ INDI
+1 NAME Oscar Tadena /Tobias/
+1 SEX M
+1 BIRT
+2 DATE 1945
+1 DEAT
+2 DATE 2000
+1 FAMC @F15@
+0 @I124@ INDI
+1 NAME Concepcion /Carmona/
+1 SEX F
+1 BIRT
+2 DATE 1908
+1 DEAT
+2 DATE 1972
+1 FAMC @F17@
+0 @I125@ INDI
+1 NAME Amelia Siazon /Carmona/
+1 SEX F
+1 DEAT Y
+1 FAMC @F17@
+0 @I126@ INDI
+1 NAME Constancio Siazon /Carmona/
+1 SEX M
+1 DEAT Y
+1 FAMC @F17@
+0 @I127@ INDI
+1 NAME Elpidia Siazon /Carmona/
+1 SEX F
+1 DEAT Y
+1 FAMC @F17@
+0 @I128@ INDI
+1 NAME Evaristo Siazon /Carmona/
+1 SEX M
+1 DEAT Y
+1 FAMC @F17@
+0 @I129@ INDI
+1 NAME Illuminada Siazon /Carmona/
+1 SEX F
+1 DEAT Y
+1 FAMC @F17@
+0 @I130@ INDI
+1 NAME Laura Siazon /Carmona/
+1 SEX F
+1 DEAT Y
+1 FAMC @F17@
+0 @I131@ INDI
+1 NAME Luz Siazon /Carmona/
+1 SEX F
+1 DEAT Y
+1 FAMC @F17@
+0 @I132@ INDI
+1 NAME Pilar Siazon /Carmona/
+1 SEX F
+1 DEAT Y
+1 FAMC @F17@
+0 @I133@ INDI
+1 NAME Gil Siazon /Catral/
+1 SEX M
+1 BIRT
+2 DATE 1906
+1 DEAT Y
+1 FAMC @F18@
+0 @I134@ INDI
+1 NAME Gaspar Siazon /Catral/
+1 SEX M
+1 DEAT Y
+1 FAMC @F18@
+0 @I135@ INDI
+1 NAME Juan Siazon /Catral/
+1 SEX M
+1 DEAT Y
+1 FAMC @F18@
+0 @I136@ INDI
+1 NAME Juanita Siazon /Catral/
+1 SEX F
+1 DEAT Y
+1 FAMC @F18@
+0 @I137@ INDI
+1 NAME Paulina Siazon /Catral/
+1 SEX F
+1 DEAT Y
+1 FAMC @F18@
+0 @I138@ INDI
+1 NAME Sergio Siazon /Catral/
+1 SEX M
+1 DEAT Y
+1 FAMC @F18@
+0 @I139@ INDI
+1 NAME Desiderio Alvarado /Siazon/
+1 SEX M
+1 BIRT
+2 DATE 1911
+1 DEAT
+2 DATE 1989
+1 FAMC @F19@
+0 @I140@ INDI
+1 NAME Faustina Alvarado /Siazon/
+1 SEX F
+1 DEAT Y
+1 FAMC @F19@
+0 @I141@ INDI
+1 NAME Francisco Alvarado /Siazon/
+1 SEX M
+1 DEAT Y
+1 FAMC @F19@
+0 @I142@ INDI
+1 NAME Ricardo Alvarado /Siazon/
+1 SEX M
+1 DEAT Y
+1 FAMC @F19@
+0 @I143@ INDI
+1 NAME Vicente Alvarado /Siazon/
+1 SEX M
+1 DEAT Y
+1 FAMC @F19@
+0 @I144@ INDI
+1 NAME Palmira Siazon /Carrillo/
+1 SEX F
+1 BIRT
+2 DATE 1920
+1 DEAT
+2 DATE 1993
+1 FAMC @F20@
+0 @I145@ INDI
+1 NAME Jesus Siazon /Carrillo/
+1 SEX M
+1 DEAT Y
+1 FAMC @F20@
+0 @F1@ FAM
+1 HUSB @I1@
+1 CHIL @I2@
+1 CHIL @I3@
+1 CHIL @I12@
+1 CHIL @I4@
+1 CHIL @I5@
+1 CHIL @I6@
+1 CHIL @I7@
+1 CHIL @I8@
+1 CHIL @I9@
+1 CHIL @I10@
+1 CHIL @I11@
+0 @F2@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 CHIL @I14@
+1 CHIL @I24@
+1 CHIL @I15@
+1 CHIL @I16@
+1 CHIL @I17@
+1 CHIL @I18@
+0 @F3@ FAM
+1 HUSB @I19@
+1 WIFE @I20@
+1 CHIL @I21@
+0 @F4@ FAM
+1 HUSB @I21@
+1 WIFE @I23@
+1 CHIL @I22@
+1 MARR
+2 DATE 5 MAY 1804
+0 @F5@ FAM
+1 HUSB @I21@
+1 WIFE @I24@
+1 CHIL @I25@
+1 CHIL @I28@
+1 CHIL @I29@
+1 CHIL @I30@
+1 CHIL @I31@
+1 CHIL @I34@
+1 CHIL @I33@
+1 CHIL @I32@
+1 MARR
+2 DATE 22 MAY 1809
+0 @F6@ FAM
+1 HUSB @I25@
+1 WIFE @I26@
+1 CHIL @I27@
+0 @F7@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 CHIL @I36@
+1 CHIL @I38@
+1 CHIL @I40@
+1 CHIL @I42@
+1 MARR
+2 DATE ABT 1846
+0 @F8@ FAM
+1 HUSB @I36@
+1 WIFE @I37@
+1 CHIL @I83@
+1 CHIL @I84@
+1 CHIL @I85@
+1 CHIL @I86@
+1 CHIL @I87@
+1 CHIL @I88@
+1 CHIL @I89@
+1 CHIL @I90@
+1 CHIL @I91@
+1 MARR
+2 DATE 28 JAN 1864
+0 @F9@ FAM
+1 HUSB @I38@
+1 WIFE @I39@
+1 CHIL @I92@
+1 CHIL @I93@
+1 CHIL @I94@
+1 CHIL @I95@
+1 CHIL @I96@
+1 CHIL @I97@
+1 CHIL @I98@
+1 CHIL @I99@
+1 CHIL @I100@
+1 MARR
+2 DATE 16 FEB 1865
+0 @F10@ FAM
+1 HUSB @I41@
+1 WIFE @I40@
+1 CHIL @I101@
+1 CHIL @I102@
+1 CHIL @I103@
+1 CHIL @I104@
+1 CHIL @I105@
+1 CHIL @I106@
+1 CHIL @I107@
+1 CHIL @I108@
+1 CHIL @I109@
+1 CHIL @I110@
+1 CHIL @I111@
+1 MARR
+2 DATE 18 MAY 1865
+0 @F11@ FAM
+1 WIFE @I43@
+1 CHIL @I44@
+0 @F12@ FAM
+1 HUSB @I42@
+1 WIFE @I44@
+1 CHIL @I45@
+1 CHIL @I46@
+1 CHIL @I47@
+1 CHIL @I48@
+1 CHIL @I51@
+1 CHIL @I52@
+1 CHIL @I53@
+1 CHIL @I54@
+1 CHIL @I55@
+1 CHIL @I57@
+1 MARR
+2 DATE 1 JUN 1881
+0 @F13@ FAM
+1 HUSB @I49@
+1 WIFE @I48@
+1 MARR
+2 DATE JUL 1923
+0 @F14@ FAM
+1 HUSB @I50@
+1 WIFE @I48@
+1 CHIL @I112@
+1 CHIL @I113@
+1 CHIL @I114@
+1 CHIL @I115@
+1 CHIL @I116@
+1 MARR
+2 DATE 4 MAR 1928
+0 @F15@ FAM
+1 HUSB @I55@
+1 WIFE @I56@
+1 CHIL @I117@
+1 CHIL @I118@
+1 CHIL @I119@
+1 CHIL @I120@
+1 CHIL @I121@
+1 CHIL @I122@
+1 CHIL @I123@
+1 MARR
+2 DATE 12 JUL 1925
+0 @F16@ FAM
+1 HUSB @I58@
+1 WIFE @I59@
+1 CHIL @I61@
+1 CHIL @I63@
+1 CHIL @I65@
+1 CHIL @I67@
+1 CHIL @I60@
+1 CHIL @I68@
+1 CHIL @I70@
+1 CHIL @I71@
+1 CHIL @I72@
+1 CHIL @I73@
+0 @F17@ FAM
+1 HUSB @I62@
+1 WIFE @I61@
+1 CHIL @I124@
+1 CHIL @I125@
+1 CHIL @I126@
+1 CHIL @I127@
+1 CHIL @I128@
+1 CHIL @I129@
+1 CHIL @I130@
+1 CHIL @I131@
+1 CHIL @I132@
+0 @F18@ FAM
+1 HUSB @I64@
+1 WIFE @I63@
+1 CHIL @I133@
+1 CHIL @I134@
+1 CHIL @I135@
+1 CHIL @I136@
+1 CHIL @I137@
+1 CHIL @I138@
+0 @F19@ FAM
+1 HUSB @I65@
+1 WIFE @I66@
+1 CHIL @I139@
+1 CHIL @I140@
+1 CHIL @I141@
+1 CHIL @I142@
+1 CHIL @I143@
+0 @F20@ FAM
+1 HUSB @I69@
+1 WIFE @I68@
+1 CHIL @I144@
+1 CHIL @I145@
+0 @F21@ FAM
+1 HUSB @I46@
+1 WIFE @I60@
+1 CHIL @I74@
+1 CHIL @I75@
+1 CHIL @I76@
+1 CHIL @I77@
+1 CHIL @I78@
+1 CHIL @I79@
+0 @F22@ FAM
+1 HUSB @I80@
+1 WIFE @I81@
+1 CHIL @I82@
+0 @F23@ FAM
+1 HUSB @I79@
+1 WIFE @I82@
+1 MARR
+2 DATE 5 APR 1955
+0 TRLR
