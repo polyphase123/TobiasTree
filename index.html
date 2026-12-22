@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#14143a);--ink:light-dark(#191a45,#eceeff);--soft:light-dark(#e6eaff,#23245c);--mid:light-dark(#54578c,#b3b9ee);--line:light-dark(#c3caf0,#3d3f85);--red:light-dark(#c8233c,#ff7d8d);--deep:#23246b}
+:root{color-scheme:light dark;--bg:#fff;--ink:#191a45;--soft:#e6eaff;--mid:#54578c;--line:#c3caf0;--red:#c8233c;--deep:#23246b}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14143a;--ink:#eceeff;--soft:#23245c;--mid:#b3b9ee;--line:#3d3f85;--red:#ff7d8d}}:root[data-theme=dark]{--bg:#14143a;--ink:#eceeff;--soft:#23245c;--mid:#b3b9ee;--line:#3d3f85;--red:#ff7d8d}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",Candara,sans-serif;overflow-x:clip}
@@ -19,7 +19,39 @@ button.lk{background:none;border:0;padding:0;min-height:0;color:var(--red);text-
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <style>
-:root{--app:light-dark(#f1f3ff,#101033);--card:light-dark(#fff,#1f2055)}
+#gate{position:fixed;inset:0;z-index:99;overflow:auto;background:#23246b;color:#fff;padding:32px 22px;text-align:center;font:18px/1.45 "Alegreya Sans",Arial,sans-serif}#gate[hidden]{display:none}#gate>div{max-width:430px;margin:auto}#gate h2{font:700 32px/1.1 Alegreya,Georgia,serif;margin:16px 0 8px}#gate p{margin:10px auto}
+#gate a,#gate button{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;margin:12px 0;border-radius:12px;font:700 18px/1.2 "Alegreya Sans",Arial,sans-serif;text-decoration:none;border:2px solid #fff;background:none;color:#fff;cursor:pointer}#gate .go1{background:#ffc83d;border-color:#ffc83d;color:#2b1c00}#gate .thin{border:0;font-weight:500;text-decoration:underline}
+#gate .how{background:#171850;border-radius:14px;padding:14px 16px;text-align:left}#gate output{display:block;min-height:1.4em;word-break:break-all}
+</style>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt1" hidden><div>
+<svg width="84" height="84" viewBox="0 0 34 34" aria-hidden="true"><path d="M15 32h4V17h-4z" fill="#a3614d"/><circle cx="17" cy="11" r="9" fill="#3d9a6d"/><circle cx="9" cy="15" r="6" fill="#2f7a55"/><circle cx="25" cy="15" r="6" fill="#2f7a55"/><circle cx="14" cy="10" r="2.200" fill="#ff5a70"/><circle cx="21" cy="13" r="2.200" fill="#ff5a70"/></svg>
+<h2 id="gt1">Open this in your phone’s browser</h2><p>You are inside another app’s browser. The family tree works best in <span id="gb">Chrome or Safari</span>.</p>
+<a id="gopen" class="go1" href="#">Open in browser</a><button id="gcopy">Copy the link</button><output id="gmsg"></output>
+<p class="how"><b>If the button does nothing:</b> tap the three dots <b>⋯</b> or <b>⋮</b> at the edge of the screen, then choose <b>Open in external browser</b>, <b>Open in Chrome</b> or <b>Open in Safari</b>.</p>
+<button id="gstay" class="thin">Continue here anyway</button></div></div>
+<script>
+// Messenger, Facebook, Instagram and similar apps open links in their own browser. Send people to the real one.
+(function(){
+  var ua=navigator.userAgent||'',$=function(i){return document.getElementById(i)},gate=$('gate');
+  var inApp=/FBAN|FBAV|FB_IAB|FBIOS|MessengerForiOS|Messenger|Instagram|Viber|\bLine\/|TikTok|musical_ly|BytedanceWebview|MicroMessenger|Snapchat|Twitter for|LinkedInApp/i.test(ua);
+  if(!inApp||!/^https?:$/.test(location.protocol))return;
+  var url=location.origin+location.pathname,android=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  var out=android?'intent://'+url.replace(/^https?:\/\//,'')+'#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end':ios?url.replace(/^https:/,'x-safari-https:'):url;
+  $('gb').textContent=android?'Chrome':ios?'Safari':'your browser';
+  if(android||ios)$('gopen').textContent='Open in '+(android?'my browser':'Safari');
+  $('gopen').href=out;gate.hidden=false;document.documentElement.style.overflow='hidden';
+  $('gcopy').onclick=function(){
+    var done=function(){$('gmsg').textContent='Link copied. Paste it in '+$('gb').textContent+'.'},show=function(){
+      var t=document.createElement('textarea');t.value=url;gate.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();ok?done():$('gmsg').textContent=url};
+    navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(url).then(done,show):show()};
+  $('gstay').onclick=function(){gate.hidden=true;document.documentElement.style.overflow=''};
+  // Android: try the jump once by itself, in a hidden frame so a refusal cannot break the page. The button stays.
+  if(android){var tried;try{tried=sessionStorage.getItem('jump');sessionStorage.setItem('jump','1')}catch(e){}if(!tried)setTimeout(function(){var f=document.createElement('iframe');f.style.display='none';f.src=out;document.body.appendChild(f);setTimeout(function(){f.remove()},3000)},250)}
+})();
+</script>
+
+<style>
+:root{--app:#f1f3ff;--card:#fff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--app:#101033;--card:#1f2055}}:root[data-theme=dark]{--app:#101033;--card:#1f2055}
 body{background:var(--app);padding-bottom:0}
 .bar{position:sticky;top:0;z-index:20;background:#23246b;color:#fff;padding:10px max(4vw,14px);padding-top:max(10px,env(safe-area-inset-top,0px))}.bar .in{display:flex;align-items:center;gap:16px}
 .bar .br{display:flex;align-items:center;gap:9px;color:#fff;text-decoration:none;font:700 23px/1 Alegreya,Georgia,serif;flex:none;min-height:44px}.bar svg{display:block}
